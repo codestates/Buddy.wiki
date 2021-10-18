@@ -9,6 +9,6 @@
   - [Final App View](https://github.com/codestates/im32project01/wiki/Final-App-View)
   - [API Document](https://github.com/codestates/im32project01/wiki/API-Documents)
   - [Stack](https://github.com/codestates/im32project01/wiki/Stack)
-  - [Flow Chart](https://github.com/codestates/im32project01/wiki/Flow-Chart)
+  - [Flow Chart(Optional)](https://github.com/codestates/im32project01/wiki/Flow-Chart)
 - [기술 레퍼런스](https://github.com/codestates/im32project01/wiki/References)
 
