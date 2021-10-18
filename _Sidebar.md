@@ -6,7 +6,7 @@
   - [Requirements](https://github.com/codestates/im32project01/wiki/Requirements)
   - [DB schema](https://github.com/codestates/im32project01/wiki/DB-Schema)
   - [Wireframe](https://github.com/codestates/im32project01/wiki/Wireframe)
-  - [UI Design](https://github.com/codestates/im32project01/wiki/UI-Design)
+  - [Final App View](https://github.com/codestates/im32project01/wiki/Final-App-View)
   - [API Document](https://github.com/codestates/im32project01/wiki/API-Documents)
   - [Stack](https://github.com/codestates/im32project01/wiki/Stack)
   - [Flow Chart](https://github.com/codestates/im32project01/wiki/Flow-Chart)
