@@ -1,4 +1,4 @@
-- [홈](https://github.com/codestates/Project_TT/wiki)
+- [홈](https://github.com/codestates/im32project01/wiki)
 - 팀
   - [Worklog](https://github.com/codestates/im32project01/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C)
   - [Team Rule](https://github.com/codestates/im32project01/wiki/Team-Rule)
