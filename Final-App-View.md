@@ -6,7 +6,7 @@
   - [Requirements](https://github.com/codestates/Project_TT/wiki/Requirements)
   - [DB schema](https://github.com/codestates/Project_TT/wiki/DB-Schema)
   - [Wireframe](https://github.com/codestates/Project_TT/wiki/Wireframe)
-  - [UI Design](https://github.com/codestates/Project_TT/wiki/UI-Design)
+  - [Final-App-View](https://github.com/codestates/Project_TT/wiki/Final-App-View)
   - [API Document](https://github.com/codestates/Project_TT/wiki/API-Documents)
   - [Stack](https://github.com/codestates/Project_TT/wiki/Stack)
   - [Flow Chart](https://github.com/codestates/Project_TT/wiki/Flow-Chart)
