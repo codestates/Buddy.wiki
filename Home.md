@@ -13,8 +13,11 @@
 일상의 무료함을 달래고 싶을 땐 저 버디(Buddy)를 찾아주세요!
 
 [Buddy Website](https://yana-buddy.com/) 
+
 [Buddy Repository](https://github.com/codestates/Buddy) 
+
 [Buddy Wiki](https://github.com/codestates/Buddy/wiki/) 
+
 
 ## Team Member
 |Name|Position|
