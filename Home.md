@@ -19,7 +19,9 @@
 [Buddy Wiki](https://github.com/codestates/Buddy/wiki/) 
 
 
-## Team Member
+## Team Introduce
+### 팀명 : YANA(You Are Not Alone)
+### Team Member
 |Name|Position|
 |---|---|
 |[황재성](https://github.com/shreder0804)|Front-End|
