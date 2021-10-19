@@ -2,7 +2,7 @@
 
 ## Bare minimum requirements
 
-- 로그인 기능 (회원가입, 회원탈퇴, 로그인, 로그아웃)
+- 로그인 기능
   - JWT를 활용한 로그인 로직 구현
   - oAuth를 활용한 구글, 카카오 로그인 로직 구현
 - 챗봇 기능 (핵심 feature)
