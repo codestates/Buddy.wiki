@@ -1,11 +1,2 @@
 # Wireframe
-![로그인](https://user-images.githubusercontent.com/45745049/135994741-a9dafe77-272a-4467-aaa2-7f6150554a8e.jpg)
-![회원가입](https://user-images.githubusercontent.com/45745049/135994841-3d530791-d28f-45db-b472-76c1d6544afa.jpg)
-![인기 여행지](https://user-images.githubusercontent.com/45745049/135994891-aa478f4f-1e28-4dc1-ba78-e00ee17ed43b.jpg)
-![테마별 여행지](https://user-images.githubusercontent.com/45745049/135994956-1a32671a-a75b-4a53-8425-419fae83f060.jpg)
-![여행지 리뷰](https://user-images.githubusercontent.com/45745049/135995030-7983293f-9f96-4346-8d47-8251bc15f78a.png)
-![베스트 포토](https://user-images.githubusercontent.com/45745049/135995049-aec7b58c-00b4-4c99-b726-5628057c3a41.jpg)
-![리뷰 게시글 - 윗 부분](https://user-images.githubusercontent.com/45745049/135995058-376bb86c-6462-4bf8-a17e-84fb93e33deb.jpg)
-![리뷰 게시글 아랫 부분](https://user-images.githubusercontent.com/45745049/135995067-927fb179-a561-4a0b-a411-72003fc35290.jpg)
-![마이페이지](https://user-images.githubusercontent.com/45745049/136162514-21d53e1b-65c0-4434-a6cb-34995663c061.png)
-![정보 수정](https://user-images.githubusercontent.com/45745049/136162509-26ff6930-e68d-4d45-998e-8c0621f070e2.png)
+[Buddy WireFrame](https://www.figma.com/file/bvav1X6UOd0JAsOFowQjQZ/Buddy?node-id=0%3A1)
