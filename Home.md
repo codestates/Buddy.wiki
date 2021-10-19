@@ -20,7 +20,7 @@
 
 
 ## Team Introduce
-### 팀명 : YANA(You Are Not Alone)
+- 팀명 : YANA(You Are Not Alone)
 ### Team Member
 |Name|Position|
 |---|---|
