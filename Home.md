@@ -1,7 +1,7 @@
 # 프로젝트 소개:
 
 ## LOGO
-![logo2](https://user-images.githubusercontent.com/69352020/137901076-f410c643-6acd-40ed-a16d-164a906ffb54.jpg)
+![logo3](https://user-images.githubusercontent.com/69352020/137902198-fca82835-c897-4834-bfb1-732c92db7ad9.jpg)
 
 ## About
 혼자 부담 없이 얘기하고 싶은 친구를 찾고 계시나요?
