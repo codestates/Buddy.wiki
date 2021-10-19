@@ -8,6 +8,6 @@
   - [Wireframe](https://github.com/codestates/Buddy/wiki/Wireframe)
   - [API Document](https://github.com/codestates/Buddy/wiki/API-Documents)
   - [Stack](https://github.com/codestates/Buddy/wiki/Stack)
-  - [Flow Chart(Optional)](https://github.com/codestates/Buddy/wiki/Flow-Chart)
+  - [Flow Chart](https://github.com/codestates/Buddy/wiki/Flow-Chart)
 - [기술 레퍼런스](https://github.com/codestates/Buddy/wiki/References)
 
