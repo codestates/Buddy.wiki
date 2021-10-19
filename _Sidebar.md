@@ -6,7 +6,6 @@
   - [Requirements](https://github.com/codestates/Buddy/wiki/Requirements)
   - [DB schema](https://github.com/codestates/Buddy/wiki/DB-Schema)
   - [Wireframe](https://github.com/codestates/Buddy/wiki/Wireframe)
-  - [Final App View](https://github.com/codestates/Buddy/wiki/Final-App-View)
   - [API Document](https://github.com/codestates/Buddy/wiki/API-Documents)
   - [Stack](https://github.com/codestates/Buddy/wiki/Stack)
   - [Flow Chart(Optional)](https://github.com/codestates/Buddy/wiki/Flow-Chart)
