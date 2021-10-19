@@ -19,8 +19,8 @@
 [Buddy Wiki](https://github.com/codestates/Buddy/wiki/) 
 
 
-## Team Introduce
-- 팀명 : YANA(You Are Not Alone)
+## Team Name
+- YANA(You Are Not Alone)
 
 ## Team Member
 |Name|Position|
