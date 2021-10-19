@@ -15,7 +15,7 @@
 [Buddy Website](https://yana-buddy.com/)
 
 ## Team Member
-|Member|Position|
+|Memb|Position|
 |---|---|
 |[황재성](https://github.com/shreder0804)|Front-End|
 |[남궁민](https://github.com/nmin11)|Front-End|
