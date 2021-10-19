@@ -13,3 +13,10 @@
 일상의 무료함을 달래고 싶을 땐 저 버디(Buddy)를 찾아주세요!
 
 [Buddy Website](https://yana-buddy.com/)
+
+## Team Member
+|Member|Position|
+|---|---|
+|[황재성](https://github.com/shreder0804)|Front-End|
+|[남궁민](https://github.com/nmin11)|Front-End|
+|[남수연](https://github.com/namtndus)|Back-End|
