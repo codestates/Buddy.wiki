@@ -10,4 +10,5 @@
   - [Stack](https://github.com/codestates/Buddy/wiki/Stack)
   - [Flow Chart](https://github.com/codestates/Buddy/wiki/Flow-Chart)
 - [기술 레퍼런스](https://github.com/codestates/Buddy/wiki/References)
+- [트러블 슈팅](https://github.com/codestates/Buddy/wiki/TroubleShooting)
 
