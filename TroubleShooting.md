@@ -8,7 +8,7 @@
 - `import Link from 'next/Image';` 를 `import Link from 'next/image';` 로 변경
 
 ## [Next.js] Build 후, Link 사용 시 서버에서 주소를 찾지 못할 때 해결 방법
-- 'Link' 태그에 'as' element를 다음과 같이 추가해야 함.
+- `Link` 태그에 `as` element를 다음과 같이 추가해야 함.
 ```html
 <Link href="/chat" as="/chat.html">
   <a>채팅</a>
