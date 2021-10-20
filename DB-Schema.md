@@ -1,2 +1,2 @@
 # DB Schema
-![Project TT](https://user-images.githubusercontent.com/75058239/136875060-8f55e32b-5cae-444a-bf7a-380302137aec.png)
+![Buddy](https://user-images.githubusercontent.com/75058239/138008487-5846d403-7f34-43de-b444-27b27dac628e.png)
