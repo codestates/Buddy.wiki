@@ -7,7 +7,7 @@
 - `import Link from 'next/Link';` 를 `import Link from 'next/link';` 로 변경
 - `import Link from 'next/Image';` 를 `import Link from 'next/image';` 로 변경
 
-## [Next.js] Build 후, Link 사용 시 서버에서 주소를 찾지 못할 때 해결 방법
+## [Next.js] Build 후, 사이트에서 새로고침 시 404 에러 해결 방법
 - `Link` 태그에 `as` element를 다음과 같이 추가해야 함.
 ```html
 <Link href="/chat" as="/chat.html">
