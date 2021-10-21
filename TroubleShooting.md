@@ -18,9 +18,15 @@
 ## [Next.js] 타입스크립트로 useState를 props 넘기는 방법
 - 부모 컴포넌트
 ```typescript
-const [test, setTest] = useState<string>('초깃값');
+import { useState } from 'react';
 
-<Child test={test} setTest={setTest} />
+export default function Parents() {
+  const [test, setTest] = useState<string>('초깃값');
+  return (
+    <Child test={test} setTest={setTest} />
+  )
+}
+
 ```
 
 - 자식 컴포넌트
