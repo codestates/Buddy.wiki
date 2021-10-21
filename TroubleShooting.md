@@ -23,7 +23,9 @@ import { useState } from 'react';
 export default function Parents() {
   const [test, setTest] = useState<string>('초깃값');
   return (
-    <Child test={test} setTest={setTest} />
+    <>
+      <Child test={test} setTest={setTest} />
+    </>
   )
 }
 
@@ -36,8 +38,10 @@ import React, { Dispatch, SetStateAction } from 'react';
 
 export default function Child(props: { test: string; setTest: Dispatch<SetStateAction<string>> }) {
   return (
-   <span>{props.test}</span>
-   <span>{props.setTest}</span>
+    <>
+      <span>{props.test}</span>
+      <span>{props.setTest}</span>
+    </>
   )
 }
 ```
