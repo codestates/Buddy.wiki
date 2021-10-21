@@ -25,6 +25,9 @@ const [test, setTest] = useState<string>('초깃값');
 
 - 자식 컴포넌트
 ```typescript
+import React, { Dispatch, SetStateAction } from 'react';
+
+
 export default function Child(props: { test: string; setTest: Dispatch<SetStateAction<string>> }) {
   return (
    <span>{props.test}</span>
