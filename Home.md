@@ -26,5 +26,5 @@
 |Name|Position|
 |---|---|
 |[황재성](https://github.com/shreder0804)|Front-End|
-|[남궁민](https://github.com/nmin11)|Front-End|
+|[남궁민](https://github.com/nmin11)|Back-End|
 |[남수연](https://github.com/namtndus)|Back-End|
