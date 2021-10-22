@@ -3,6 +3,9 @@
 ## LOGO
 ![logo2](https://user-images.githubusercontent.com/69352020/138382301-cd4cd58e-a013-4b43-b87f-e939372c3fd1.jpg)
 
+## ICON
+![logo512](https://user-images.githubusercontent.com/69352020/138382946-d1b44680-8713-44b2-83a8-84e555779bdb.png)
+
 ## About
 혼자 부담 없이 얘기하고 싶은 친구를 찾고 계시나요?
 
