@@ -5,6 +5,7 @@
 - 로그인 기능
   - JWT를 활용한 로그인 로직 구현
   - oAuth를 활용한 구글, 카카오 로그인 로직 구현
+  - 마이페이지 CRUD 구현
 
 
 ## Advanced requirements
