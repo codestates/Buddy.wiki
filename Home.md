@@ -38,8 +38,8 @@
 
 ![](https://img.shields.io/badge/FRONT-REACT-9cf?style=for-the-badge&logo=react)  
 ![](https://img.shields.io/badge/FRONT-REACT_Router-9cf?style=for-the-badge&logo=react)  
-![](https://img.shields.io/badge/FRONT-AXIOS-b31b1b?style=for-the-badge&logo=axios)
-![](https://img.shields.io/badge/FRONT-STOMP-9cf?style=for-the-badge&logo=stomp)
+![](https://img.shields.io/badge/FRONT-AXIOS-b31b1b?style=for-the-badge&logo=axios)  
+![](https://img.shields.io/badge/FRONT-STOMP-9cf?style=for-the-badge&logo=stomp)  
 
 ### Back-End
 
@@ -47,6 +47,6 @@
 ![](https://img.shields.io/badge/BACK-Spring_BOOT-6db33f?style=for-the-badge&logo=springboot)  
 ![](https://img.shields.io/badge/BACK-Spring_Security-6db33f?style=for-the-badge&logo=springsecurity)  
 ![](https://img.shields.io/badge/BACK-JPA-4682b4?style=for-the-badge&logo=jpa)  
-![](https://img.shields.io/badge/BACK-JWT-000000?style=for-the-badge&logo=json-web-tokens)
-![](https://img.shields.io/badge/BACK-WebSocket-6db33f?style=for-the-badge&logo=Websocket)  
+![](https://img.shields.io/badge/BACK-JWT-000000?style=for-the-badge&logo=json-web-tokens)  
+![](https://img.shields.io/badge/BACK-WebSocket-6db33f?style=for-the-badge&logo=Websocket)   
 
