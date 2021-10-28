@@ -31,3 +31,20 @@
 |[황재성](https://github.com/shreder0804)|Front-End|
 |[남궁민](https://github.com/nmin11)|Back-End|
 |[남수연](https://github.com/namtndus)|Back-End|
+
+## Tech Stack
+
+### Front-End
+
+![](https://img.shields.io/badge/FRONT-REACT-9cf?style=for-the-badge&logo=react)  
+![](https://img.shields.io/badge/FRONT-REACT_Router-9cf?style=for-the-badge&logo=react)  
+![](https://img.shields.io/badge/FRONT-AXIOS-b31b1b?style=for-the-badge&logo=axios)
+
+### Back-End
+
+![](https://img.shields.io/badge/BACK-JAVA-007396?style=for-the-badge&logo=java)  
+![](https://img.shields.io/badge/BACK-Spring_BOOT-6db33f?style=for-the-badge&logo=springboot)  
+![](https://img.shields.io/badge/BACK-Spring_Security-6db33f?style=for-the-badge&logo=springsecurity)  
+![](https://img.shields.io/badge/BACK-JPA-4682b4?style=for-the-badge&logo=jpa)  
+![](https://img.shields.io/badge/BACK-JWT-000000?style=for-the-badge&logo=json-web-tokens)
+
