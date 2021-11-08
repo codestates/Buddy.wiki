@@ -45,7 +45,6 @@
 
 ![](https://img.shields.io/badge/BACK-JAVA-007396?style=for-the-badge&logo=java)  
 ![](https://img.shields.io/badge/BACK-Spring_BOOT-6db33f?style=for-the-badge&logo=springboot)  
-![](https://img.shields.io/badge/BACK-Spring_Security-6db33f?style=for-the-badge&logo=springsecurity)  
 ![](https://img.shields.io/badge/BACK-JPA-4682b4?style=for-the-badge&logo=jpa)  
 ![](https://img.shields.io/badge/BACK-JWT-000000?style=for-the-badge&logo=json-web-tokens)  
 ![](https://img.shields.io/badge/BACK-WebSocket-6db33f?style=for-the-badge&logo=Websocket)   
