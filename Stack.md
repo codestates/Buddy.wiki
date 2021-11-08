@@ -1,5 +1,6 @@
 # Stack
-![stack](https://user-images.githubusercontent.com/69352020/140671552-c7239bfd-adc8-4e5c-aed7-f9f7c3899881.jpg)
+![stack](https://user-images.githubusercontent.com/69352020/140672599-1bb0102d-f3c4-49d6-b8ff-62f316198c87.jpg)
+
 
 
 
