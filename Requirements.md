@@ -10,5 +10,5 @@
 
 ## Advanced requirements
 
-- 익명 채팅방 기능
-  - socket.io와 websocket을 통한 익명 채팅 구현
+- 랜덤 채팅방 기능
+  - Websocket과 Stomp를 통한 랜덤 채팅 구현
