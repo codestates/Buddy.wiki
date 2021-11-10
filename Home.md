@@ -4,9 +4,9 @@
 # Team Member
 |Name|Position|
 |---|---|
-|[황재성](https://github.com/shreder0804)|Front-End|
-|[남궁민](https://github.com/nmin11)|Back-End|
-|[남수연](https://github.com/namtndus)|Back-End|
+|[황재성](https://github.com/shreder0804){:target="_blank"}|Front-End|
+|[남궁민](https://github.com/nmin11){:target="_blank"}|Back-End|
+|[남수연](https://github.com/namtndus){:target="_blank"}|Back-End|
 
 # 프로젝트 소개:
 ![logo2](https://user-images.githubusercontent.com/69352020/138382301-cd4cd58e-a013-4b43-b87f-e939372c3fd1.jpg)
