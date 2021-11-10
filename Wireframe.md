@@ -1,5 +1,4 @@
 # Wireframe
-[Buddy WireFrame](https://www.figma.com/file/bvav1X6UOd0JAsOFowQjQZ/Buddy?node-id=0%3A1)
 
 ### Landing Page
 ![1Landing Page](https://user-images.githubusercontent.com/69352020/138009599-f5dbcd94-57a3-4dee-a13a-28ac6a74de27.png)
