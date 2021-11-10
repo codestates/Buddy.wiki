@@ -1,3 +1,6 @@
+# Team Name
+- YANA(You Are Not Alone)
+
 # 프로젝트 소개:
 ![logo2](https://user-images.githubusercontent.com/69352020/138382301-cd4cd58e-a013-4b43-b87f-e939372c3fd1.jpg)
 
@@ -16,9 +19,6 @@
 
 [Buddy Wiki](https://github.com/codestates/Buddy/wiki/) 
 
-
-## Team Name
-- YANA(You Are Not Alone)
 
 ## Team Member
 |Name|Position|
