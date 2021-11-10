@@ -53,6 +53,7 @@
 ![](https://img.shields.io/badge/FRONT-REACT_Router-9cf?style=for-the-badge&logo=react)  
 ![](https://img.shields.io/badge/FRONT-AXIOS-9cf?style=for-the-badge&logo=react)  
 ![](https://img.shields.io/badge/FRONT-STOMP-9cf?style=for-the-badge&logo=react)  
+![](https://img.shields.io/badge/FRONT-SOCKJS-9cf?style=for-the-badge)  
 
 ### Back-End
 
