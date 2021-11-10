@@ -1,6 +1,13 @@
 # Team Name
 - YANA(You Are Not Alone)
 
+# Team Member
+|Name|Position|
+|---|---|
+|[황재성](https://github.com/shreder0804)|Front-End|
+|[남궁민](https://github.com/nmin11)|Back-End|
+|[남수연](https://github.com/namtndus)|Back-End|
+
 # 프로젝트 소개:
 ![logo2](https://user-images.githubusercontent.com/69352020/138382301-cd4cd58e-a013-4b43-b87f-e939372c3fd1.jpg)
 
@@ -36,12 +43,6 @@
 ### 새롭게 만난 친구와 즐거운 대화를 나누세요
 ![tuto05](https://user-images.githubusercontent.com/69352020/141188662-71b96ef9-1e99-4069-ac8c-6b6213629eb9.gif)
 
-## Team Member
-|Name|Position|
-|---|---|
-|[황재성](https://github.com/shreder0804)|Front-End|
-|[남궁민](https://github.com/nmin11)|Back-End|
-|[남수연](https://github.com/namtndus)|Back-End|
 
 ## Tech Stack
 
