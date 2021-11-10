@@ -28,19 +28,19 @@
 [Buddy Wiki](https://github.com/codestates/Buddy/wiki/) 
 
 ## Tutorial
-### 회원가입을 진행해주세요
+### 1. 회원가입을 진행해주세요
 ![tuto01](https://user-images.githubusercontent.com/69352020/141188651-18f84926-6b10-482b-acdd-83a61a4d519d.gif)
 
-### 회원가입을 완료해볼까요
+### 2. 회원가입을 완료해볼까요
 ![tuto02](https://user-images.githubusercontent.com/69352020/141188658-ce3e511f-55fd-4a13-9d9f-7c7f224181d6.gif)
 
-### 로그인 해주세요
+### 3. 로그인 해주세요
 ![tuto03](https://user-images.githubusercontent.com/69352020/141188660-3dfcf506-add7-4828-be30-ad16c63506da.gif)
 
-### 채팅 메뉴에서 랜덤매칭 해주세요
+### 4. 채팅 메뉴에서 랜덤매칭 해주세요
 ![tuto04](https://user-images.githubusercontent.com/69352020/141188661-db869ffd-abdc-4d94-b201-eb516bb30a52.gif)
 
-### 새롭게 만난 친구와 즐거운 대화를 나누세요
+### 5. 새롭게 만난 친구와 즐거운 대화를 나누세요
 ![tuto05](https://user-images.githubusercontent.com/69352020/141188662-71b96ef9-1e99-4069-ac8c-6b6213629eb9.gif)
 
 ## Flowchart
