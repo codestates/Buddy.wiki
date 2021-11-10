@@ -5,6 +5,7 @@
 ![logo2](https://user-images.githubusercontent.com/69352020/138382301-cd4cd58e-a013-4b43-b87f-e939372c3fd1.jpg)
 
 ## About
+
 혼자 부담 없이 얘기하고 싶은 친구를 찾고 계시나요?
 
 심심한 날 모르는 사람들과 대화를 나누고 싶으신가요?
@@ -30,6 +31,7 @@
 ## Tech Stack
 
 ### Front-End
+![stack](https://user-images.githubusercontent.com/69352020/140672599-1bb0102d-f3c4-49d6-b8ff-62f316198c87.jpg)
 
 ![](https://img.shields.io/badge/FRONT-REACT-9cf?style=for-the-badge&logo=react)  
 ![](https://img.shields.io/badge/FRONT-REACT_Router-9cf?style=for-the-badge&logo=react)  
