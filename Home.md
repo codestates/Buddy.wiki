@@ -27,6 +27,9 @@
 
 [Buddy Wiki](https://github.com/codestates/Buddy/wiki/) 
 
+## Landing Page
+![landing](https://user-images.githubusercontent.com/69352020/141191432-2558b24f-9a28-44b7-a816-77fece01c0a3.gif)
+
 ## Tutorial
 ### 1. 회원가입을 진행해주세요
 ![tuto01](https://user-images.githubusercontent.com/69352020/141188651-18f84926-6b10-482b-acdd-83a61a4d519d.gif)
