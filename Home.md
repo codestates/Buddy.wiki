@@ -45,10 +45,9 @@
 
 
 ## Tech Stack
-
-### Front-End
 ![stack](https://user-images.githubusercontent.com/69352020/140672599-1bb0102d-f3c4-49d6-b8ff-62f316198c87.jpg)
 
+### Front-End
 ![](https://img.shields.io/badge/FRONT-REACT-9cf?style=for-the-badge&logo=react)  
 ![](https://img.shields.io/badge/FRONT-REACT_Router-9cf?style=for-the-badge&logo=react)  
 ![](https://img.shields.io/badge/FRONT-AXIOS-9cf?style=for-the-badge&logo=react)  
@@ -56,7 +55,6 @@
 ![](https://img.shields.io/badge/FRONT-SOCKJS-9cf?style=for-the-badge)  
 
 ### Back-End
-
 ![](https://img.shields.io/badge/BACK-JAVA-007396?style=for-the-badge&logo=java)  
 ![](https://img.shields.io/badge/BACK-Spring_BOOT-6db33f?style=for-the-badge&logo=springboot)  
 ![](https://img.shields.io/badge/BACK-JPA-4682b4?style=for-the-badge&logo=jpa)  
